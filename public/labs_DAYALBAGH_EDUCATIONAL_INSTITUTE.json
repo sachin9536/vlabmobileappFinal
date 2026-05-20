@@ -1,0 +1,27 @@
+{
+  "labs": [
+    {
+      "text": "Virtual Power Lab",
+      "link": "https://vp-dei.vlabs.ac.in/Dreamweaver/"
+    },
+    {
+      "text": "Metal Forming Virtual Simulation Lab",
+      "link": "https://msvs-dei.vlabs.ac.in/"
+    },
+    {
+      "text": "3D Printing Virtual Simulation Lab",
+      "link": "https://3dp-dei.vlabs.ac.in/"
+    },
+    {
+      "text": "Control Engineering Lab (New)",
+      "link": "https://ce-dei.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Soami Satsangee",
+    "position": "Department of Chemical Sciences",
+    "institution": "DAYALBAGH",
+    "phone": "+919760230620,+915622801545",
+    "email": "deiusic@gmail.com,cm.markan@gmail.com"
+  }
+}

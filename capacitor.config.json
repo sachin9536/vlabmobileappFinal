@@ -1,0 +1,6 @@
+{
+  "appId": "com.vlabmobile.app",
+  "appName": "vlabmobileapp",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,111 @@
+{
+  "labs": [
+    {
+      "text": "Problem Solving Lab",
+      "link": "https://ps-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Structural Dynamics Lab",
+      "link": "https://sd-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Hydraulics and Fluid Mechanics Lab",
+      "link": "https://eerc03-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Basic Engineering Mechanics and Strength of Materials Lab",
+      "link": "https://eerc01-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Quantum Chemistry Lab",
+      "link": "https://ccnsb04-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Data Structures - I",
+      "link": "https://ds1-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Data Structures - II",
+      "link": "https://ds2-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Soil Mechanics Lab",
+      "link": "https://smfe-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Artificial Neural Networks Lab",
+      "link": "https://cse22-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Molecular Fluorescence Spectroscopy Lab",
+      "link": "https://mfs-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Colloid and Surface Chemistry Lab",
+      "link": "https://csc-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Molecular Absorption Spectroscopy Lab",
+      "link": "https://mas-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Circular Dichroism Spectroscopy Lab",
+      "link": "https://cds-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Physical Chemistry (IIITH) Lab",
+      "link": "https://ccnsb06-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Data Structures Lab",
+      "link": "https://cse01-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Computer Programming Lab",
+      "link": "https://cse02-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Computer Organization Lab",
+      "link": "https://cse11-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Speech Signal Processing Lab",
+      "link": "https://ssp-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Image Processing Lab",
+      "link": "https://cse19-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Computational Linguistics Lab",
+      "link": "https://cl-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Natural Language Processing Lab",
+      "link": "https://nlp-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Cryptography Lab",
+      "link": "https://cse29-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Python Programming Lab: Advanced Topics (New)",
+      "link": "https://python-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Artificial Intelligence II Lab (New)",
+      "link": "https://ai2-iiith.vlabs.ac.in/"
+    },
+    {
+      "text": "Artificial Intelligence I Lab (New)",
+      "link": "https://ai1-iiith.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Venkatesh Choppella",
+    "position": "Department of Computer Science & Engineering",
+    "institution": "IIIT HYDERABAD",
+    "phone": "+914066531000 Ext:1443",
+    "email": "venkatesh.choppella@iiit.ac.in"
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Advanced Mechanics Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                     ADVANCED MECHANICS OF SOLIDS  by L Srinath",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU, University of Delhi (UG)",
+    "link": "https://am-amrt.vlabs.ac.in/"
+  },
+  {
+    "name": "Basics of Physics",
+    "institute": "IIT KANPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://bop-iitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Basics of Physics Lab II (New)",
+    "institute": "IIT KANPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://bop2-iitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Anthropology Lab",
+    "institute": "IIT GUWAHATI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://da-iitg.vlabs.ac.in/"
+  },
+  {
+    "name": "Electricity and Magnetism Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://em-amrt.vlabs.ac.in/"
+  },
+  {
+    "name": "Heat and Thermodynamics Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Heat and Thermodynamics by Mark Waldo Zemansky",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU, University of Delhi (UG)",
+    "link": "https://ht-amrt.vlabs.ac.in/"
+  },
+  {
+    "name": "Laser Optics Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Laser and Non Linear Optics by B.B. Laud",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU, University of Delhi (UG, PG)",
+    "link": "https://lo-amrt.vlabs.ac.in/"
+  },
+  {
+    "name": "Mechanical Metallurgy Lab (New)",
+    "institute": "IIT KANPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://mec-met-iitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Mechanics Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://mech-amrt.vlabs.ac.in/"
+  },
+  {
+    "name": "Optics Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "http://vlab.amrita.edu/index.php?sub=1&brch=281"
+  },
+  {
+    "name": "Physics Laboratory I (New)",
+    "institute": "NITK SURATHKAL",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "http://ph1-nitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Probability and Statistics Lab (New)",
+    "institute": "IIT DELHI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ps-iitd.vlabs.ac.in/"
+  },
+  {
+    "name": "Queuing Theory and Modelling Lab (New)",
+    "institute": "IIT DELHI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://qtm-iitd.vlabs.ac.in/"
+  },
+  {
+    "name": "Virtual Astrophysics Lab",
+    "institute": "IIT KANPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://va-iitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Virtual English and Communication Lab",
+    "institute": "IIT GUWAHATI",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Effective English Communication\n By Mohan Krishna, Krishna Mohan Meenakshi Raman",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ve-iitg.vlabs.ac.in/"
+  }
+]

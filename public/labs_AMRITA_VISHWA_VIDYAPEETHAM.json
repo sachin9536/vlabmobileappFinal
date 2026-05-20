@@ -1,0 +1,135 @@
+{
+  "labs": [
+    {
+      "text": "Bioinformatics Virtual Lab I",
+      "link": "https://vlab.amrita.edu/index.php?sub=3&brch=273"
+    },
+    {
+      "text": "Bioinformatics Virtual Lab II",
+      "link": "https://vlab.amrita.edu/index.php?sub=3&brch=274"
+    },
+    {
+      "text": "Bioinformatics Virtual Lab III",
+      "link": "https://vlab.amrita.edu/index.php?sub=3&brch=275"
+    },
+    {
+      "text": "Systems Biology Virtual Lab",
+      "link": "http://amrita.vlab.co.in/index.php?sub=3&brch=276"
+    },
+    {
+      "text": "Computer-Aided Drug Design Virtual Lab",
+      "link": "https://vlab.amrita.edu/index.php?sub=3&brch=277"
+    },
+    {
+      "text": "Biological Image Processing Lab",
+      "link": "https://vlab.amrita.edu/index.php?sub=3&brch=278"
+    },
+    {
+      "text": "Neurophysiology Lab",
+      "link": "https://nvl-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Neuron Simulation Lab",
+      "link": "https://nsvl-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Biochemistry Virtual Lab I",
+      "link": "https://biotech01.vlabs.ac.in/"
+    },
+    {
+      "text": "Population Ecology I",
+      "link": "https://pev-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Population Ecology II",
+      "link": "https://pevii-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Immunology Virtual Lab II",
+      "link": "https://ivl2-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Microbiology Virtual Lab I",
+      "link": "https://mvi-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Microbiology Virtual Lab II",
+      "link": "https://mvii-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Molecular biology Virtual Lab I",
+      "link": "https://mbvi-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Molecular Biology Virtual Lab II",
+      "link": "https://mbvii-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Cell Biology Virtual Lab I",
+      "link": "https://cbi-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Cell Biology Virtual Lab II",
+      "link": "https://cbii-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Advanced Mechanics Virtual Lab",
+      "link": "https://am-amrt.vlabs.ac.in/"
+    },
+    {
+      "text": "Laser Optics Virtual Lab",
+      "link": "https://lo-amrt.vlabs.ac.in/"
+    },
+    {
+      "text": "Heat and Thermodynamics Virtual Lab",
+      "link": "https://ht-amrt.vlabs.ac.in/"
+    },
+    {
+      "text": "Physical Chemistry (Amrita) Lab",
+      "link": "http://vlab.amrita.edu/index.php?sub=2&brch=190"
+    },
+    {
+      "text": "Inorganic Chemistry Virtual Lab",
+      "link": "http://vlab.amrita.edu/index.php?sub=2&brch=193"
+    },
+    {
+      "text": "Electricity and Magnetism Virtual Lab",
+      "link": "https://em-amrt.vlabs.ac.in/"
+    },
+    {
+      "text": "Optics Virtual Lab",
+      "link": "http://vlab.amrita.edu/index.php?sub=1&brch=281"
+    },
+    {
+      "text": "Mechanics Virtual Lab",
+      "link": "https://mech-amrt.vlabs.ac.in/"
+    },
+    {
+      "text": "Biosignal Processing and Analysis Lab",
+      "link": "https://bpa-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Bioinformatics and Data Science in Biotechnology Lab",
+      "link": "https://bds-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Immunology Virtual Lab I",
+      "link": "https://ivl1-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Biosensor Virtual Lab (New)",
+      "link": "https://biosensor-au.vlabs.ac.in/"
+    },
+    {
+      "text": "Bioinformatics and Computational Biology Virtual Lab (New)",
+      "link": "https://bcb-au.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Krishnashree Achuthan",
+    "position": "Department of Computer Science & Engineering",
+    "institution": "AMRITA VISHWA VIDYAPEETHAM",
+    "phone": "",
+    "email": "krishna@amrita.edu"
+  }
+}

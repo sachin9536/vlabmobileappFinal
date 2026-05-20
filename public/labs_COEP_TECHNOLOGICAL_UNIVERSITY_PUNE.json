@@ -1,0 +1,83 @@
+{
+  "labs": [
+    {
+      "text": "Sensors Modeling & Simulation Lab",
+      "link": "https://sl-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Industrial Automation Lab",
+      "link": "https://ial-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Electrical Machines (COEP) Lab",
+      "link": "https://em-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "PLC Lab",
+      "link": "https://plc-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Vibration and Acoustics Lab",
+      "link": "https://va-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Micromachining Lab",
+      "link": "https://mm-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "FAB Lab",
+      "link": "https://fab-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Biomedical and Signal Processing Lab",
+      "link": "https://bmsp-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Hybrid Electronics Lab",
+      "link": "https://he-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Process Loop Component for Current and Pneumatic Converters Lab",
+      "link": "https://plcip-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Process Loop Component for High Low Selector and Alarm Annunciators Lab",
+      "link": "https://plchla-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Process Loop Component for Transmitter and Tank Applications Lab",
+      "link": "https://plctt-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Process Loop Component and Control Valve for Various Applications Lab",
+      "link": "https://plccom-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Basics of Pneumatic Components Lab",
+      "link": "https://pc-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Engineering Geology Lab (New)",
+      "link": "https://eg-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Instrumentation and Control Lab (New)",
+      "link": "https://ic-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Sensors and Instrumentation Lab (New)",
+      "link": "https://sil-coep.vlabs.ac.in/"
+    },
+    {
+      "text": "Embedded System Design with 8051 and PIC Microcontrollers (New)",
+      "link": "https://esd-coep.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Sudhir Agashe",
+    "position": "Department of Instrumentation & Control",
+    "institution": "COEP Technological University Pune",
+    "phone": "+912025507601",
+    "email": "sda.instru@coeptech.ac.in"
+  }
+}

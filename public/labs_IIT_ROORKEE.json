@@ -1,0 +1,63 @@
+{
+  "labs": [
+    {
+      "text": "Electrical Machines Lab",
+      "link": "https://ems-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Surveying Lab",
+      "link": "https://sl-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Biomedical Instrumentation Lab",
+      "link": "https://bmi-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Bio-Medical Signal & Image Processing Lab",
+      "link": "https://bmsip-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Electronics Lab-I",
+      "link": "https://de-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Analog Electronics Lab",
+      "link": "https://ae-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Analog and Digital Electronics Lab I (New)",
+      "link": "https://ade-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Analog and Digital Electronics Lab II (New)",
+      "link": "https://ade2-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Electrical Measurements Lab (New)",
+      "link": "https://elms-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Optical Communication Lab (New)",
+      "link": "https://oc-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Power Electronics Lab (New)",
+      "link": "https://pe-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Microwave Engineering Lab (New)",
+      "link": "https://me-iitr.vlabs.ac.in/"
+    },
+    {
+      "text": "Basic Electrical Science Lab (New)",
+      "link": "https://bes-iitr.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "RS Anand",
+    "position": "Department of Electrical Engineering",
+    "institution": "IIT ROORKEE",
+    "phone": "+911332285593",
+    "email": "anandfee@gmail.com"
+  }
+}

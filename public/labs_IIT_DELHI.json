@@ -1,0 +1,47 @@
+{
+  "labs": [
+    {
+      "text": "Bioreactor Modeling and Simulation Lab",
+      "link": "http://38.100.110.143/model/index.html"
+    },
+    {
+      "text": "Smart Structures and Dynamics Lab",
+      "link": "https://vssd-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Concrete Structures Lab",
+      "link": "https://cs-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Waves and Vibration Transmission in Periodic Structures Lab",
+      "link": "https://wvtps-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Structural Analysis II Virtual Lab (New)",
+      "link": "https://sa2-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Queuing Theory and Modelling Lab (New)",
+      "link": "https://qtm-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Probability and Statistics Lab (New)",
+      "link": "https://ps-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Power Electronics I Virtual Lab (New)",
+      "link": "https://pe1-iitd.vlabs.ac.in/"
+    },
+    {
+      "text": "Power Electronics II Virtual Lab (New)",
+      "link": "https://pe2-iitd.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Ranjan Bose",
+    "position": "Department of Electrical Engineering",
+    "institution": "IIT DELHI",
+    "phone": "+911126591048",
+    "email": "rbose@ee.iitd.ac.in"
+  }
+}

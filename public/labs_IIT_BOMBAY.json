@@ -1,0 +1,131 @@
+{
+  "labs": [
+    {
+      "text": "Chemical Engineering Lab",
+      "link": "https://ce-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Single Board Heater System Lab",
+      "link": "https://ee32-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Applications Lab",
+      "link": "https://da-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Logic Design Lab (Logic Gates & Mux-Demux)",
+      "link": "https://dld-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Heat Transfer Lab (New)",
+      "link": "https://ht-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Engineering Physics Lab I (New)",
+      "link": "https://ep-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Systems of Linear Equations Lab (New)",
+      "link": "https://nm-sle-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Roots of Equation Lab (New)",
+      "link": "https://nm-re-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Ordinary Differential Equation Lab (New)",
+      "link": "https://nm-ode-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Regression Analysis Lab (New)",
+      "link": "https://nm-regression-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Interpolation Lab (New)",
+      "link": "https://nm-interpolation-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Eigen Analysis Lab (New)",
+      "link": "https://nm-ea-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Differentiation Lab (New)",
+      "link": "https://nm-differentiation-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Conduction Lab I (New)",
+      "link": "https://htc1-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Conduction Lab II (New)",
+      "link": "https://htc2-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Radiation Lab (New)",
+      "link": "https://htr-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Forced and Natural Convection Lab (New)",
+      "link": "https://htfnc-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Dynamics of Fluid Flow Lab (New)",
+      "link": "https://fm-dff-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Kinematics of Flow and Ideal Flow Lab (New)",
+      "link": "https://fm-kif-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Buoyancy and Flotation Lab (New)",
+      "link": "http://fm-bf-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Viscous Flow, Compressible Flow, Boundary Layer Virtual Lab (New)",
+      "link": "https://fm-vfc-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Flow through Pipes Virtual Lab (New)",
+      "link": "https://fm-ftp-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Hydrostatic Forces on Surface Lab (New)",
+      "link": "https://fm-hfs-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Pressure and its Measurement Virtual Lab (New)",
+      "link": "https://fm-pm-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Fluid Properties Virtual Lab (New)",
+      "link": "https://fm-fp-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Integration Lab (New)",
+      "link": "https://nm-integration-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Partial Differential Equation Lab (New)",
+      "link": "https://nm-pde-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Univariate Analysis Lab (New)",
+      "link": "https://nm-ua-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Thermodynamics II Virtual Lab (New)",
+      "link": "https://thermodynamics-iitb.vlabs.ac.in/"
+    },
+    {
+      "text": "Engineering Physics Lab II (New)",
+      "link": "https://ep2-iitb.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Santosh Noronha",
+    "position": "Department of Chemical Engineering",
+    "institution": "IIT BOMBAY",
+    "phone": "+912225767238",
+    "email": "noronha@che.iitb.ac.in"
+  }
+}

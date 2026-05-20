@@ -1,0 +1,43 @@
+{
+  "labs": [
+    {
+      "text": "Material Response to Microstructural, Mechanical, Thermal and Biological Stimuli Lab",
+      "link": "https://mrmsmtbs-iitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Virtual Astrophysics Lab",
+      "link": "https://va-iitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Ultrafast Laser Spectroscopy Lab",
+      "link": "http://home.iitk.ac.in/~dgoswami/vlab/index.php"
+    },
+    {
+      "text": "Electron Microscopy for Beginners",
+      "link": "https://emb-iitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Python Programming Lab",
+      "link": "https://python-iitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Basics of Physics",
+      "link": "https://bop-iitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Mechanical Metallurgy Lab (New)",
+      "link": "https://mec-met-iitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Basics of Physics Lab II (New)",
+      "link": "https://bop2-iitk.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Kantesh Balani",
+    "position": "Department of Materials Science & Engineering",
+    "institution": "IIT KANPUR",
+    "phone": "+915122596194",
+    "email": "kbalani@iitk.ac.in"
+  }
+}

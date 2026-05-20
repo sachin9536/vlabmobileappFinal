@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Analog and Digital Electronics Lab I (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ade-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Analog and Digital Electronics Lab II (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ade2-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Analog Electronics Circuits Virtual Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://aec-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Analog Electronics Lab",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ae-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Basic Electronics Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Integrated Electronics: Millman & Halkias ; McGrawHill\n                                                                       Electronic circuit analysis and design (Second edition): D.A.Neamen; TMH\n                                                                       Electronics Principles: Malvino ; McGrawHill\n                                                                       Electronics Circuits: Donald L. Schilling & Charles Belove ; McGrawHill",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   IPU, MDU, KUK, UPTU, RTU, UTU, PTU (UG)",
+    "link": "https://be-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Applications Lab",
+    "institute": "IIT BOMBAY",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://da-iitb.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Electronic Circuits Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                     DIGITAL DESIGN ? Third Edition , M.Morris Mano, Pearson Education/PHI.\n                                                                       Digital Principles and Design ? Donald D.Givone, Tata McGraw Hill, Edition.\n                                                                       John F Wakerly, ?Digital Design Principles and Practices 3/e?, Pearson Education 2001.\n                                                                       J P. Hayes, ?Introduction to Digital Logic Design?, Addison-Wesley Publishing Co\n                                                                       Charles H. Roth, Jr. Fundamentals of logic design, Cengage Learning, New Delhi",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   MDU, KUK, UPTU, UTU, IPU, PTU (UG)",
+    "link": "https://dec-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Electronics Lab-I",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://de-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Electronics Lab-II",
+    "institute": "IIT GUWAHATI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://de-iitg.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Logic Design Lab (Logic Gates & Mux-Demux)",
+    "institute": "IIT BOMBAY",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://dld-iitb.vlabs.ac.in/"
+  },
+  {
+    "name": "Digital Signal Processing Virtual Laboratory",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://dsp-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Embedded System Design with 8051 and PIC Microcontrollers (New)",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://esd-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Hybrid Electronics Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                     J. F. Wakerly, Digital Design Principles and Practices, Fourth Edition, Prentice-Hall, 2005.\n                                                                       R. L. Tokheim, Digital electronics, Principles and applications, 6th Edition, Tata McGraw Hill Edition, 2003",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   MDU, KUK, UPTU, UTU, IPU, PTU (UG)",
+    "link": "https://he-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Microelectronics and VLSI Engineering Laboratory",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://mevlsi-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "VLSI Design Testing Laboratory (New)",
+    "institute": "NITK SURATHKAL",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://vlsi-nitk.vlabs.ac.in/"
+  }
+]

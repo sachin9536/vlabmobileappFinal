@@ -1,0 +1,44 @@
+{
+  "name": "vlabmobileapp",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "scrape": "node src/plugins/scraper.js  && sleep 2 && node src/plugins/VlabsAreas.js ",
+    "dev": "npm run && vite",
+    "build": "npm run  && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --fix --ignore-path .gitignore"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/electron": "^2.5.0",
+    "@capacitor/ios": "^6.1.2",
+    "@fortawesome/fontawesome-svg-core": "^6.7.1",
+    "@fortawesome/free-solid-svg-icons": "^6.7.1",
+    "@fortawesome/vue-fontawesome": "^3.0.8",
+    "@mdi/font": "7.0.96",
+    "bootstrap": "^5.2.3",
+    "core-js": "^3.8.3",
+    "jquery": "^3.6.4",
+    "popper.js": "^1.16.1",
+    "roboto-fontface": "*",
+    "vue": "^3.2.13",
+    "vue-carousel": "^0.18.0",
+    "vue-router": "^4.3.2",
+    "vuetify": "^3.0.0",
+    "vuex": "^4.0.2",
+    "webfontloader": "^1.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^3.0.3",
+    "eslint": "^8.22.0",
+    "eslint-plugin-vue": "^9.3.0",
+    "puppeteer": "^19.11.1",
+    "sass": "^1.55.0",
+    "vite": "^3.1.9",
+    "vite-plugin-vuetify": "^1.0.0-alpha.12"
+  }
+}

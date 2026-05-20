@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Analog Signals, Network and Measurement Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://asnm-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Basic Electrical Science Lab (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://bes-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Basics of Pneumatic Components Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://pc-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Control Engineering Lab (New)",
+    "institute": "DAYALBAGH",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ce-dei.vlabs.ac.in/"
+  },
+  {
+    "name": "Electrical Machines (COEP) Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://em-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Electrical Machines Lab",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ems-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Electrical Measurements Lab (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://elms-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Industrial Automation Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Advanced Industrial Control Technology BY Peng Zhang\n                                                                       Cybersecurity for Industrial Control Systems: SCADA, DCS, PLC, HMI, and SIS By Tyson Macaulay, Bryan L. Singer",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, PTU, UTU (UG)",
+    "link": "https://ial-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Industrial Electric Drives Lab",
+    "institute": "NITK SURATHKAL",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ied-nitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Microwave Engineering Lab (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://me-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Optical Communication Lab (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://oc-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "PLC Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Programmable Logic Controller By William Bolton\n                                                                       Advanced Industrial Control Technology BY Peng Zhang",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, UTU, PTU (UG)",
+    "link": "https://plc-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Power Electronics I Virtual Lab (New)",
+    "institute": "IIT DELHI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://pe1-iitd.vlabs.ac.in/"
+  },
+  {
+    "name": "Power Electronics II Virtual Lab (New)",
+    "institute": "IIT DELHI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://pe2-iitd.vlabs.ac.in/"
+  },
+  {
+    "name": "Power Electronics Lab (New)",
+    "institute": "IIT ROORKEE",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://pe-iitr.vlabs.ac.in/"
+  },
+  {
+    "name": "Process Loop Component and Control Valve for Various Applications Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://plccom-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Process Loop Component for Current and Pneumatic Converters Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://plcip-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Process Loop Component for High Low Selector and Alarm Annunciators Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://plchla-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Process Loop Component for Transmitter and Tank Applications Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://plctt-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Real Time Embedded Systems Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Embedded Systems By Raj Kamal\n                                                                       Real-Time Concepts for Embedded Systems By Qing Li, Caroline Yao",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, UTU, PTU (UG)",
+    "link": "http://vlabs.iitkgp.ac.in/rtes/"
+  },
+  {
+    "name": "Sensors Modeling & Simulation Lab",
+    "institute": "COEP Technological University Pune",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://sl-coep.vlabs.ac.in/"
+  },
+  {
+    "name": "Single Board Heater System Lab",
+    "institute": "IIT BOMBAY",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ee32-iitb.vlabs.ac.in/"
+  },
+  {
+    "name": "Substation Automation Lab",
+    "institute": "NITK SURATHKAL",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://sa-nitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Virtual High Voltage Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://vhv-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Virtual Laboratory For Simulation and Gaming",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "http://vlabs.iitkgp.ac.in/gs/"
+  },
+  {
+    "name": "Virtual Power Lab",
+    "institute": "DAYALBAGH",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://vp-dei.vlabs.ac.in/Dreamweaver/"
+  }
+]

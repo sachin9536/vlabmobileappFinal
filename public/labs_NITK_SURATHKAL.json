@@ -1,0 +1,99 @@
+{
+  "labs": [
+    {
+      "text": "Fluid Mechanics Lab",
+      "link": "https://fm-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Transportation Engineering Lab",
+      "link": "https://ts-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Environmental Engineering Lab I",
+      "link": "https://ee1-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Environmental Engineering Lab II",
+      "link": "https://ee2-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Fluid Machinery Lab",
+      "link": "https://fmc-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Marine Structure Lab",
+      "link": "https://ms-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Mining Geology Lab",
+      "link": "https://mg-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Industrial Electric Drives Lab",
+      "link": "https://ied-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Mechanics of Machine Lab I",
+      "link": "https://mm-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Machine Dynamics & Mechanical Vibration Lab",
+      "link": "https://mdmv-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Process Control, Reaction Engineering and Unit Operations Lab",
+      "link": "https://uorepc-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Strength of Materials Lab",
+      "link": "https://sm-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Dynamics of Machine Lab",
+      "link": "https://dom-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Substation Automation Lab",
+      "link": "https://sa-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Mechanics of Machines Lab 2",
+      "link": "https://mm2-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Geotechnical Engineering Lab (New)",
+      "link": "https://gte-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Engineering Graphics Lab (New)",
+      "link": "https://eg-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Advanced Remote Sensing and GIS Lab (New)",
+      "link": "https://ars-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Physics Laboratory I (New)",
+      "link": "http://ph1-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Heat Transfer Lab (New)",
+      "link": "https://ht-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "VLSI Design Testing Laboratory (New)",
+      "link": "https://vlsi-nitk.vlabs.ac.in/"
+    },
+    {
+      "text": "Vibration Lab II (New)",
+      "link": "https://vibration2-nitk.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "K. V. Gangadharan",
+    "position": "Centre for System Design",
+    "institution": "NITK SURATHKAL",
+    "phone": "0824 2473915",
+    "email": "solve@nitk.edu.in"
+  }
+}

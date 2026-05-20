@@ -1,0 +1,79 @@
+{
+  "labs": [
+    {
+      "text": "Mine Automation & Virtual Reality",
+      "link": "https://mv-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Virtual Laboratory For Simulation and Gaming",
+      "link": "http://vlabs.iitkgp.ac.in/gs/"
+    },
+    {
+      "text": "Mechanisms and Robotics Lab",
+      "link": "https://mr-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Virtual High Voltage Lab",
+      "link": "https://vhv-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Model Based Fault Detection Lab",
+      "link": "http://vlabs.iitkgp.ac.in/mbfd/"
+    },
+    {
+      "text": "Analog Signals, Network and Measurement Lab",
+      "link": "https://asnm-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Electronic Circuits Lab",
+      "link": "https://dec-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Computer Organisation and Architecture Lab",
+      "link": "https://coa-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Real Time Embedded Systems Lab",
+      "link": "http://vlabs.iitkgp.ac.in/rtes/"
+    },
+    {
+      "text": "Basic Electronics Lab",
+      "link": "https://be-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Kinematics and Dynamics of Mechanisms Lab",
+      "link": "https://kdm-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Soft Computing Tools in Engineering Lab",
+      "link": "https://scte-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Chemical Process Dynamics Laboratory",
+      "link": "https://cpd-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Signal Processing Virtual Laboratory",
+      "link": "https://dsp-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Microelectronics and VLSI Engineering Laboratory",
+      "link": "https://mevlsi-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Software Engineering Lab",
+      "link": "https://se-iitkgp.vlabs.ac.in/"
+    },
+    {
+      "text": "Analog Electronics Circuits Virtual Lab",
+      "link": "https://aec-iitkgp.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "C S Kumar",
+    "position": "Department of Mechanical Engineering",
+    "institution": "IIT KHARAGPUR",
+    "phone": "+913222282934",
+    "email": "kumar@mtech.iitkgp.ernet.in"
+  }
+}

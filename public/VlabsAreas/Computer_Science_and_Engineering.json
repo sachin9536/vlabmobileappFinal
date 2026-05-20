@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Artificial Intelligence I Lab (New)",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ai1-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Artificial Intelligence II Lab (New)",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ai2-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Artificial Neural Networks Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Geotechnical Engineering by Tata Mc-Graw Hill",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://cse22-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Computational Linguistics Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://cl-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Computer Organisation and Architecture Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Computer Organization and Design, 2nd Ed., by David A. Patterson and John L. Hennessy, Morgan 1997,\n                                                                       Kauffmann,Computer System Architecture by M. Mano, 2001, Prentice-Hall.\n                                                                       Computer Architecture- Nicholas Carter, 2002, T.M.H.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU (UG)",
+    "link": "https://coa-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Computer Organization Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                      Computer Organization and Design:The Hardware/Software Interface by David A. Patterson and John L. Hennessy\n                                                                       Computer Organization? by Carl Hamachar, Zvonco Vranesic and Safwat Zaky\n                                                                       Computer Systems Design and Architecture? by Vincent P. Heuring and Harry F. Jordan",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   IPU (UG)",
+    "link": "https://cse11-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Computer Programming Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     The C Programming Language by Dennis Ritchie and Brian Kernighan.\n                                                                       The Practice of Programming by Kernighan and Pike.\n                                                                       Expert C Programming, Deep C Secrets by Peter van der Linden.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU (UG)",
+    "link": "https://cse02-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Creative Design, Prototyping & Experiential Lab",
+    "institute": "IIT GUWAHATI",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://cpe-iitg.vlabs.ac.in/"
+  },
+  {
+    "name": "Cryptography Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     william stallings - network security\n                                                                       cryptography and network security by wade trappe\n                                                                       Network Management by U. Dlack (MGH)",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   IPU (UG)",
+    "link": "https://cse29-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Data Structures - I",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ds1-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Data Structures - II",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ds2-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Data Structures Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Fundamentals of Data structures by Ellis Horowitz & Sartaj Sahni, Pub, 1983,AW\n                                                                       Data Structures and Program Design in C By Robert Kruse, PHI,\n                                                                       Theory & Problems of Data Structures by Jr. Symour Lipschetz, Schaum?s outline by TMH",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU (UG)",
+    "link": "https://cse01-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Image Processing Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Digital Image Processing? by Rafael C. Gonzalez and Richard E. Woods\n                                                                       Image Processing, Analysis and Machine Vision? by Milan Sonka, Vaclav Hlavac and Roger Boyle\n                                                                       Fundamentals of Digital Image Processing by Anil K. Jain",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU (UG)",
+    "link": "https://cse19-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Natural Language Processing Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://nlp-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Problem Solving Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ps-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Python Programming Lab",
+    "institute": "IIT KANPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://python-iitk.vlabs.ac.in/"
+  },
+  {
+    "name": "Python Programming Lab: Advanced Topics (New)",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://python-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Soft Computing Tools in Engineering Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://scte-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Software Engineering Lab",
+    "institute": "IIT KHARAGPUR",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://se-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "name": "Speech Signal Processing Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Signal & System ? Simon Hykin & Barry Van Veen\n                                                                       Signals & System Oppenheim & Schafer\n                                                                       Discrete Time Signal Processing ? Oppenheim & Schafer",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU (UG)",
+    "link": "https://ssp-iiith.vlabs.ac.in/"
+  }
+]

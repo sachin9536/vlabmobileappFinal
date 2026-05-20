@@ -1,0 +1,31 @@
+{
+  "labs": [
+    {
+      "text": "Virtual Mass Transfer Lab",
+      "link": "https://vmt-iitg.vlabs.ac.in/"
+    },
+    {
+      "text": "Virtual English and Communication Lab",
+      "link": "https://ve-iitg.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Electronics Lab-II",
+      "link": "https://de-iitg.vlabs.ac.in/"
+    },
+    {
+      "text": "Digital Anthropology Lab",
+      "link": "https://da-iitg.vlabs.ac.in/"
+    },
+    {
+      "text": "Creative Design, Prototyping & Experiential Lab",
+      "link": "https://cpe-iitg.vlabs.ac.in/"
+    }
+  ],
+  "contactInfo": {
+    "contactPerson": "Ratnajit Bhattacharjee",
+    "position": "Department of Electronics & Electrical Engineering",
+    "institution": "IIT GUWAHATI",
+    "phone": "+913612582503",
+    "email": "ratnajit@iitg.ernet.in"
+  }
+}

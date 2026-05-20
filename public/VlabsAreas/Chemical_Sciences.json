@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Circular Dichroism Spectroscopy Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Circular Dichroism: Principles and Applications By Nina Berova, Koji Nakanishi",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://cds-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Colloid and Surface Chemistry Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Colloid and Surface Chemistry By E.D. Shchukin, A.V. Pertsov, E.A. Amelina, A.S. Zelenev",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://csc-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Inorganic Chemistry Virtual Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Inorganic Chemistry for Undergraduates By R.Gopalan",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU, University of Delhi (UG)",
+    "link": "http://vlab.amrita.edu/index.php?sub=2&brch=193"
+  },
+  {
+    "name": "Molecular Absorption Spectroscopy Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                     Atomic and Molecular Spectroscopy: Basic Aspects and Practical Applications  By Sune Svanberg",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://mas-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Molecular Fluorescence Spectroscopy Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://mfs-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Physical Chemistry (Amrita) Lab",
+    "institute": "AMRITA VISHWA VIDYAPEETHAM",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   KUK, MDU, RTU, UPTU, IPU, University of Delhi (UG, PG)",
+    "link": "http://vlab.amrita.edu/index.php?sub=2&brch=190"
+  },
+  {
+    "name": "Physical Chemistry (IIITH) Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ccnsb06-iiith.vlabs.ac.in/"
+  },
+  {
+    "name": "Quantum Chemistry Lab",
+    "institute": "IIIT HYDERABAD",
+    "referenceBooks": "Reference Books \n                               \n                                                                    No book found in record.",
+    "syllabusMapping": "Syllabus Mapping \n                                \n                                   No syllabus found in record.",
+    "link": "https://ccnsb04-iiith.vlabs.ac.in/"
+  }
+]

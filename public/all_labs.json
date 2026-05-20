@@ -1,0 +1,1094 @@
+[
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Bioreactor Modeling and Simulation Lab",
+    "labLink": "http://38.100.110.143/model/index.html"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Smart Structures and Dynamics Lab",
+    "labLink": "https://vssd-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Concrete Structures Lab",
+    "labLink": "https://cs-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Waves and Vibration Transmission in Periodic Structures Lab",
+    "labLink": "https://wvtps-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Structural Analysis II Virtual Lab (New)",
+    "labLink": "https://sa2-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Queuing Theory and Modelling Lab (New)",
+    "labLink": "https://qtm-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Probability and Statistics Lab (New)",
+    "labLink": "https://ps-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Power Electronics I Virtual Lab (New)",
+    "labLink": "https://pe1-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_DELHI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-delhi",
+    "labName": "Power Electronics II Virtual Lab (New)",
+    "labLink": "https://pe2-iitd.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Chemical Engineering Lab",
+    "labLink": "https://ce-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Single Board Heater System Lab",
+    "labLink": "https://ee32-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Digital Applications Lab",
+    "labLink": "https://da-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Digital Logic Design Lab (Logic Gates & Mux-Demux)",
+    "labLink": "https://dld-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Heat Transfer Lab (New)",
+    "labLink": "https://ht-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Engineering Physics Lab I (New)",
+    "labLink": "https://ep-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Systems of Linear Equations Lab (New)",
+    "labLink": "https://nm-sle-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Roots of Equation Lab (New)",
+    "labLink": "https://nm-re-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Ordinary Differential Equation Lab (New)",
+    "labLink": "https://nm-ode-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Regression Analysis Lab (New)",
+    "labLink": "https://nm-regression-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Interpolation Lab (New)",
+    "labLink": "https://nm-interpolation-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Eigen Analysis Lab (New)",
+    "labLink": "https://nm-ea-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Differentiation Lab (New)",
+    "labLink": "https://nm-differentiation-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Conduction Lab I (New)",
+    "labLink": "https://htc1-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Conduction Lab II (New)",
+    "labLink": "https://htc2-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Radiation Lab (New)",
+    "labLink": "https://htr-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Forced and Natural Convection Lab (New)",
+    "labLink": "https://htfnc-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Dynamics of Fluid Flow Lab (New)",
+    "labLink": "https://fm-dff-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Kinematics of Flow and Ideal Flow Lab (New)",
+    "labLink": "https://fm-kif-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Buoyancy and Flotation Lab (New)",
+    "labLink": "http://fm-bf-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Viscous Flow, Compressible Flow, Boundary Layer Virtual Lab (New)",
+    "labLink": "https://fm-vfc-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Flow through Pipes Virtual Lab (New)",
+    "labLink": "https://fm-ftp-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Hydrostatic Forces on Surface Lab (New)",
+    "labLink": "https://fm-hfs-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Pressure and its Measurement Virtual Lab (New)",
+    "labLink": "https://fm-pm-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Fluid Properties Virtual Lab (New)",
+    "labLink": "https://fm-fp-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Integration Lab (New)",
+    "labLink": "https://nm-integration-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Partial Differential Equation Lab (New)",
+    "labLink": "https://nm-pde-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Univariate Analysis Lab (New)",
+    "labLink": "https://nm-ua-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Thermodynamics II Virtual Lab (New)",
+    "labLink": "https://thermodynamics-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_BOMBAY",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-bombay",
+    "labName": "Engineering Physics Lab II (New)",
+    "labLink": "https://ep2-iitb.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Material Response to Microstructural, Mechanical, Thermal and Biological Stimuli Lab",
+    "labLink": "https://mrmsmtbs-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Virtual Astrophysics Lab",
+    "labLink": "https://va-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Ultrafast Laser Spectroscopy Lab",
+    "labLink": "http://home.iitk.ac.in/~dgoswami/vlab/index.php"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Electron Microscopy for Beginners",
+    "labLink": "https://emb-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Python Programming Lab",
+    "labLink": "https://python-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Basics of Physics",
+    "labLink": "https://bop-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Mechanical Metallurgy Lab (New)",
+    "labLink": "https://mec-met-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KANPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kanpur",
+    "labName": "Basics of Physics Lab II (New)",
+    "labLink": "https://bop2-iitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Problem Solving Lab",
+    "labLink": "https://ps-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Structural Dynamics Lab",
+    "labLink": "https://sd-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Hydraulics and Fluid Mechanics Lab",
+    "labLink": "https://eerc03-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Basic Engineering Mechanics and Strength of Materials Lab",
+    "labLink": "https://eerc01-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Quantum Chemistry Lab",
+    "labLink": "https://ccnsb04-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Data Structures - I",
+    "labLink": "https://ds1-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Data Structures - II",
+    "labLink": "https://ds2-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Soil Mechanics Lab",
+    "labLink": "https://smfe-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Artificial Neural Networks Lab",
+    "labLink": "https://cse22-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Molecular Fluorescence Spectroscopy Lab",
+    "labLink": "https://mfs-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Colloid and Surface Chemistry Lab",
+    "labLink": "https://csc-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Molecular Absorption Spectroscopy Lab",
+    "labLink": "https://mas-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Circular Dichroism Spectroscopy Lab",
+    "labLink": "https://cds-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Physical Chemistry (IIITH) Lab",
+    "labLink": "https://ccnsb06-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Data Structures Lab",
+    "labLink": "https://cse01-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Computer Programming Lab",
+    "labLink": "https://cse02-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Computer Organization Lab",
+    "labLink": "https://cse11-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Speech Signal Processing Lab",
+    "labLink": "https://ssp-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Image Processing Lab",
+    "labLink": "https://cse19-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Computational Linguistics Lab",
+    "labLink": "https://cl-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Natural Language Processing Lab",
+    "labLink": "https://nlp-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Cryptography Lab",
+    "labLink": "https://cse29-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Python Programming Lab: Advanced Topics (New)",
+    "labLink": "https://python-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Artificial Intelligence II Lab (New)",
+    "labLink": "https://ai2-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIIT_HYDERABAD",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iiit-hyderabad",
+    "labName": "Artificial Intelligence I Lab (New)",
+    "labLink": "https://ai1-iiith.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Bioinformatics Virtual Lab I",
+    "labLink": "https://vlab.amrita.edu/index.php?sub=3&brch=273"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Bioinformatics Virtual Lab II",
+    "labLink": "https://vlab.amrita.edu/index.php?sub=3&brch=274"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Bioinformatics Virtual Lab III",
+    "labLink": "https://vlab.amrita.edu/index.php?sub=3&brch=275"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Systems Biology Virtual Lab",
+    "labLink": "http://amrita.vlab.co.in/index.php?sub=3&brch=276"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Computer-Aided Drug Design Virtual Lab",
+    "labLink": "https://vlab.amrita.edu/index.php?sub=3&brch=277"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Biological Image Processing Lab",
+    "labLink": "https://vlab.amrita.edu/index.php?sub=3&brch=278"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Neurophysiology Lab",
+    "labLink": "https://nvl-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Neuron Simulation Lab",
+    "labLink": "https://nsvl-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Biochemistry Virtual Lab I",
+    "labLink": "https://biotech01.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Population Ecology I",
+    "labLink": "https://pev-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Population Ecology II",
+    "labLink": "https://pevii-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Immunology Virtual Lab II",
+    "labLink": "https://ivl2-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Microbiology Virtual Lab I",
+    "labLink": "https://mvi-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Microbiology Virtual Lab II",
+    "labLink": "https://mvii-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Molecular biology Virtual Lab I",
+    "labLink": "https://mbvi-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Molecular Biology Virtual Lab II",
+    "labLink": "https://mbvii-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Cell Biology Virtual Lab I",
+    "labLink": "https://cbi-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Cell Biology Virtual Lab II",
+    "labLink": "https://cbii-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Advanced Mechanics Virtual Lab",
+    "labLink": "https://am-amrt.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Laser Optics Virtual Lab",
+    "labLink": "https://lo-amrt.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Heat and Thermodynamics Virtual Lab",
+    "labLink": "https://ht-amrt.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Physical Chemistry (Amrita) Lab",
+    "labLink": "http://vlab.amrita.edu/index.php?sub=2&brch=190"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Inorganic Chemistry Virtual Lab",
+    "labLink": "http://vlab.amrita.edu/index.php?sub=2&brch=193"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Electricity and Magnetism Virtual Lab",
+    "labLink": "https://em-amrt.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Optics Virtual Lab",
+    "labLink": "http://vlab.amrita.edu/index.php?sub=1&brch=281"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Mechanics Virtual Lab",
+    "labLink": "https://mech-amrt.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Biosignal Processing and Analysis Lab",
+    "labLink": "https://bpa-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Bioinformatics and Data Science in Biotechnology Lab",
+    "labLink": "https://bds-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Immunology Virtual Lab I",
+    "labLink": "https://ivl1-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Biosensor Virtual Lab (New)",
+    "labLink": "https://biosensor-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "AMRITA_VISHWA_VIDYAPEETHAM",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-amrita-vishwa-vidyapeetham",
+    "labName": "Bioinformatics and Computational Biology Virtual Lab (New)",
+    "labLink": "https://bcb-au.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "DAYALBAGH_EDUCATIONAL_INSTITUTE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-dayalbagh",
+    "labName": "Virtual Power Lab",
+    "labLink": "https://vp-dei.vlabs.ac.in/Dreamweaver/"
+  },
+  {
+    "collegeName": "DAYALBAGH_EDUCATIONAL_INSTITUTE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-dayalbagh",
+    "labName": "Metal Forming Virtual Simulation Lab",
+    "labLink": "https://msvs-dei.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "DAYALBAGH_EDUCATIONAL_INSTITUTE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-dayalbagh",
+    "labName": "3D Printing Virtual Simulation Lab",
+    "labLink": "https://3dp-dei.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "DAYALBAGH_EDUCATIONAL_INSTITUTE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-dayalbagh",
+    "labName": "Control Engineering Lab (New)",
+    "labLink": "https://ce-dei.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Fluid Mechanics Lab",
+    "labLink": "https://fm-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Transportation Engineering Lab",
+    "labLink": "https://ts-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Environmental Engineering Lab I",
+    "labLink": "https://ee1-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Environmental Engineering Lab II",
+    "labLink": "https://ee2-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Fluid Machinery Lab",
+    "labLink": "https://fmc-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Marine Structure Lab",
+    "labLink": "https://ms-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Mining Geology Lab",
+    "labLink": "https://mg-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Industrial Electric Drives Lab",
+    "labLink": "https://ied-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Mechanics of Machine Lab I",
+    "labLink": "https://mm-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Machine Dynamics & Mechanical Vibration Lab",
+    "labLink": "https://mdmv-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Process Control, Reaction Engineering and Unit Operations Lab",
+    "labLink": "https://uorepc-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Strength of Materials Lab",
+    "labLink": "https://sm-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Dynamics of Machine Lab",
+    "labLink": "https://dom-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Substation Automation Lab",
+    "labLink": "https://sa-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Mechanics of Machines Lab 2",
+    "labLink": "https://mm2-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Geotechnical Engineering Lab (New)",
+    "labLink": "https://gte-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Engineering Graphics Lab (New)",
+    "labLink": "https://eg-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Advanced Remote Sensing and GIS Lab (New)",
+    "labLink": "https://ars-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Physics Laboratory I (New)",
+    "labLink": "http://ph1-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Heat Transfer Lab (New)",
+    "labLink": "https://ht-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "VLSI Design Testing Laboratory (New)",
+    "labLink": "https://vlsi-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "NITK_SURATHKAL",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-nitk-surathkal",
+    "labName": "Vibration Lab II (New)",
+    "labLink": "https://vibration2-nitk.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Sensors Modeling & Simulation Lab",
+    "labLink": "https://sl-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Industrial Automation Lab",
+    "labLink": "https://ial-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Electrical Machines (COEP) Lab",
+    "labLink": "https://em-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "PLC Lab",
+    "labLink": "https://plc-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Vibration and Acoustics Lab",
+    "labLink": "https://va-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Micromachining Lab",
+    "labLink": "https://mm-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "FAB Lab",
+    "labLink": "https://fab-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Biomedical and Signal Processing Lab",
+    "labLink": "https://bmsp-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Hybrid Electronics Lab",
+    "labLink": "https://he-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Process Loop Component for Current and Pneumatic Converters Lab",
+    "labLink": "https://plcip-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Process Loop Component for High Low Selector and Alarm Annunciators Lab",
+    "labLink": "https://plchla-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Process Loop Component for Transmitter and Tank Applications Lab",
+    "labLink": "https://plctt-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Process Loop Component and Control Valve for Various Applications Lab",
+    "labLink": "https://plccom-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Basics of Pneumatic Components Lab",
+    "labLink": "https://pc-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Engineering Geology Lab (New)",
+    "labLink": "https://eg-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Instrumentation and Control Lab (New)",
+    "labLink": "https://ic-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Sensors and Instrumentation Lab (New)",
+    "labLink": "https://sil-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "COEP_TECHNOLOGICAL_UNIVERSITY_PUNE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-coe-pune",
+    "labName": "Embedded System Design with 8051 and PIC Microcontrollers (New)",
+    "labLink": "https://esd-coep.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Mine Automation & Virtual Reality",
+    "labLink": "https://mv-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Virtual Laboratory For Simulation and Gaming",
+    "labLink": "http://vlabs.iitkgp.ac.in/gs/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Mechanisms and Robotics Lab",
+    "labLink": "https://mr-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Virtual High Voltage Lab",
+    "labLink": "https://vhv-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Model Based Fault Detection Lab",
+    "labLink": "http://vlabs.iitkgp.ac.in/mbfd/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Analog Signals, Network and Measurement Lab",
+    "labLink": "https://asnm-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Digital Electronic Circuits Lab",
+    "labLink": "https://dec-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Computer Organisation and Architecture Lab",
+    "labLink": "https://coa-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Real Time Embedded Systems Lab",
+    "labLink": "http://vlabs.iitkgp.ac.in/rtes/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Basic Electronics Lab",
+    "labLink": "https://be-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Kinematics and Dynamics of Mechanisms Lab",
+    "labLink": "https://kdm-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Soft Computing Tools in Engineering Lab",
+    "labLink": "https://scte-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Chemical Process Dynamics Laboratory",
+    "labLink": "https://cpd-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Digital Signal Processing Virtual Laboratory",
+    "labLink": "https://dsp-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Microelectronics and VLSI Engineering Laboratory",
+    "labLink": "https://mevlsi-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Software Engineering Lab",
+    "labLink": "https://se-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_KHARAGPUR",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-kharagpur",
+    "labName": "Analog Electronics Circuits Virtual Lab",
+    "labLink": "https://aec-iitkgp.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Electrical Machines Lab",
+    "labLink": "https://ems-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Surveying Lab",
+    "labLink": "https://sl-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Biomedical Instrumentation Lab",
+    "labLink": "https://bmi-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Bio-Medical Signal & Image Processing Lab",
+    "labLink": "https://bmsip-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Digital Electronics Lab-I",
+    "labLink": "https://de-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Analog Electronics Lab",
+    "labLink": "https://ae-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Analog and Digital Electronics Lab I (New)",
+    "labLink": "https://ade-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Analog and Digital Electronics Lab II (New)",
+    "labLink": "https://ade2-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Electrical Measurements Lab (New)",
+    "labLink": "https://elms-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Optical Communication Lab (New)",
+    "labLink": "https://oc-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Power Electronics Lab (New)",
+    "labLink": "https://pe-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Microwave Engineering Lab (New)",
+    "labLink": "https://me-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_ROORKEE",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-roorkee",
+    "labName": "Basic Electrical Science Lab (New)",
+    "labLink": "https://bes-iitr.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_GUWAHATI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-guwahati",
+    "labName": "Virtual Mass Transfer Lab",
+    "labLink": "https://vmt-iitg.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_GUWAHATI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-guwahati",
+    "labName": "Virtual English and Communication Lab",
+    "labLink": "https://ve-iitg.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_GUWAHATI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-guwahati",
+    "labName": "Digital Electronics Lab-II",
+    "labLink": "https://de-iitg.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_GUWAHATI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-guwahati",
+    "labName": "Digital Anthropology Lab",
+    "labLink": "https://da-iitg.vlabs.ac.in/"
+  },
+  {
+    "collegeName": "IIT_GUWAHATI",
+    "collegeLink": "https://www.vlab.co.in/participating-institute-iit-guwahati",
+    "labName": "Creative Design, Prototyping & Experiential Lab",
+    "labLink": "https://cpe-iitg.vlabs.ac.in/"
+  }
+]
