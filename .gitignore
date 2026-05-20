@@ -37,8 +37,5 @@ ios/capacitor-cordova-ios-plugins/
 ios.zip
 *.zip
 
-# Word/Office docs (not source code)
-*.docx
-
 # yarn lockfile (using package-lock.json)
 yarn.lock
